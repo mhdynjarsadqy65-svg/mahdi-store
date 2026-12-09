@@ -1,0 +1,110 @@
+!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MAHDI | فروشگاه اینترنتی</title>
+
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="logo">
+            MAHDI
+        </div>
+
+        <nav class="navigation">
+            <a href="#">صفحه اصلی</a>
+            <a href="#products">محصولات</a>
+            <a href="#about">درباره ما</a>
+            <a href="#contact">تماس با ما</a>
+        </nav>
+
+        
+<button class="cart-button" onclick="toggleCart()">
+    🛒 سبد خرید
+    <span id="cart-count">0</span>
+</button>
+
+
+    </header>
+  
+<div class="cart-modal" id="cart-modal">
+
+    <div class="cart-content">
+
+        <button class="close-cart" onclick="toggleCart()">
+            ✕
+        </button>
+
+        <h2>سبد خرید من</h2>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-total">
+            مبلغ کل:
+            <span id="cart-total">۰ تومان</span>
+        </div>
+
+        <button class="checkout-button">
+            ادامه خرید
+        </button>
+
+    </div>
+
+</div>
+
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+                <h1>به فروشگاه MAHDI خوش آمدید</h1>
+
+                <p>
+                    تجربه‌ای متفاوت از خرید اینترنتی
+                </p>
+
+                <a href="#products" class="shop-button">
+                    مشاهده محصولات
+                </a>
+            </div>
+
+        </section>
+
+        <section class="products" id="products">
+
+            <h2>محصولات فروشگاه</h2>
+
+            <div class="product-list" id="product-list">
+
+                <!-- محصولات در این قسمت قرار می‌گیرند -->
+
+            </div>
+
+        </section>
+
+        <section class="about" id="about">
+            <h2>درباره MAHDI</h2>
+            <p>
+                فروشگاه اینترنتی MAHDI،
+                همراه شما برای خریدی آسان و مطمئن.
+            </p>
+        </section>
+
+    </main>
+
+    <footer id="contact">
+        <p>تمامی حقوق متعلق به فروشگاه MAHDI است.</p>
+    </footer>
+
+    <script src="Script.js"></script>
+
+</body>
+</html>
