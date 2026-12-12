@@ -1,5 +1,5 @@
-file:///data/user/0/com.foxdebug.acodefree/files/public/Mahdi/Script.js
- producconstts = [
+
+ const products = [
     {
         id: 1,
         name: "هدفون بی‌سیم",
